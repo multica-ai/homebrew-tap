@@ -1,6 +1,6 @@
 # Multica Homebrew Tap
 
-Homebrew formulae for [Multica](https://github.com/multica-ai/multica) — local agent runtime and management tool for the Multica platform.
+Homebrew formulae for [Multica](https://github.com/multica-ai/multica) — local agent runtime and CLI for Multica.
 
 ## Install
 
