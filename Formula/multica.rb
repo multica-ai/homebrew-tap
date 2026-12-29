@@ -5,20 +5,20 @@
 class Multica < Formula
   desc "Multica CLI — local agent runtime and management tool for the Multica platform"
   homepage "https://github.com/multica-ai/multica"
-  version "0.18.0"
+  version "0.19.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/multica-ai/multica/releases/download/v0.18.0/multica-cli-0.18.0-darwin-amd64.tar.gz"
-      sha256 "934c75c0d06e79660e65365b21d880ca69b68b115b93792872577aab85b92a9c"
+      url "https://github.com/multica-ai/multica/releases/download/v0.19.0/multica-cli-0.19.0-darwin-amd64.tar.gz"
+      sha256 "618c491b0baf820954b543b0a461b606d7baf3aadb73eae2604d56b6a0645a00"
 
       define_method(:install) do
         bin.install "multica"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/multica-ai/multica/releases/download/v0.18.0/multica-cli-0.18.0-darwin-arm64.tar.gz"
-      sha256 "4b9ff04755f25d71bd356b97105456e8f7b809089dfe87602c2d6d15b996ff5f"
+      url "https://github.com/multica-ai/multica/releases/download/v0.19.0/multica-cli-0.19.0-darwin-arm64.tar.gz"
+      sha256 "b44300d9048932a14efb00ed31941b0101f114b8774da31625b3af6a5d17e782"
 
       define_method(:install) do
         bin.install "multica"
@@ -28,15 +28,15 @@ class Multica < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/multica-ai/multica/releases/download/v0.18.0/multica-cli-0.18.0-linux-amd64.tar.gz"
-      sha256 "9c1bb83ba409e3fd6cb89e42ab84a7608027781226b8a40622b7d458158836a8"
+      url "https://github.com/multica-ai/multica/releases/download/v0.19.0/multica-cli-0.19.0-linux-amd64.tar.gz"
+      sha256 "a15ba9d46ad681005b64e89d897d2938aaed67f02064ec327392e3cbb279b88f"
       define_method(:install) do
         bin.install "multica"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/multica-ai/multica/releases/download/v0.18.0/multica-cli-0.18.0-linux-arm64.tar.gz"
-      sha256 "93c50104aa89411466b937b4a56deb514edca16513613e5992749fd3a2e40895"
+      url "https://github.com/multica-ai/multica/releases/download/v0.19.0/multica-cli-0.19.0-linux-arm64.tar.gz"
+      sha256 "359d47f9712e31ddf95dc1400ed0c6899ff57f678bf34f998f6134515e062ad5"
       define_method(:install) do
         bin.install "multica"
       end
